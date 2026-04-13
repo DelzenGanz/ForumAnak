@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #FFFDF7;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #FFF4E6;
+  --color-surface-teal: #E8FAF8;
+  --color-primary: #FF6B35;
+  --color-primary-hover: #E85A25;
+  --color-secondary: #4ECDC4;
+  --color-tertiary: #FFE66D;
+  --color-quaternary: #FF8ED4;
+  --color-dark: #2D3436;
+  --color-muted: #636E72;
+  --color-border: #E8E4DD;
+
+  --font-display: 'Baloo 2', cursive;
+  --font-heading: 'Nunito', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* Tape effect for sticker cards */
+.tape {
+  position: relative;
+}
+
+.tape::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 20px;
+  width: 50px;
+  height: 18px;
+  background: rgba(255, 230, 109, 0.6);
+  transform: rotate(-3deg);
+  border-radius: 2px;
+  z-index: 1;
+}
+
+.tape-right::before {
+  left: auto;
+  right: 20px;
+  transform: rotate(3deg);
+}
